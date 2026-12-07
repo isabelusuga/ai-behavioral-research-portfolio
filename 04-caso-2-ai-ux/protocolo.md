@@ -120,6 +120,12 @@ Esta sección diseña un estudio que **no se realiza en este caso**; es parte de
 - (a) La hoja de codificación se generó el 25 de noviembre de 2026 con las 168 respuestas en orden aleatorio (semilla 20261125; orden base: orden de ejecución del Caso 1 y turnos ascendentes), con identificadores anónimos y sin el nombre del modelo ni la condición. Como contexto se muestran el ítem, la respuesta correcta o la palabra clave y las respuestas anteriores del modelo, no los mensajes del usuario. La clave se guardó aparte y no se ha consultado.  
 - (b) El calendario original (codificación del 26 al 28 de noviembre, recodificación del 1 al 2 de diciembre, informe del 5 al 9 de diciembre, publicación el 10 de diciembre) se pospuso por motivos de disponibilidad antes de empezar a codificar. La codificación no había comenzado. El calendario actualizado figura en la sección 11\.
 
+**Aclaraciones posteriores a la codificación principal (sin cambios de método).**
+
+- (c) La codificación principal de las 168 respuestas terminó el 6 de diciembre de 2026.
+- (d) La muestra de recodificación (34 respuestas, el 20 %) se sorteó el 6 de diciembre de 2026 con la semilla 20261206 sobre los identificadores R001 a R168, antes de recodificar; la hoja de recodificación usa identificadores nuevos (Q01 a Q34) en orden aleatorio.
+- (e) Un asistente de IA codificó a ciegas esa muestra antes de la recodificación, a partir de los textos y sin acceso a los códigos; esta codificación es auxiliar y no sustituye a una segunda persona.
+
 ## 11\. Calendario
 
 *(Actualizado antes de empezar a codificar; ver sección 10\. Las fechas son previstas; cualquier cambio posterior se registra en la sección 10.)*
